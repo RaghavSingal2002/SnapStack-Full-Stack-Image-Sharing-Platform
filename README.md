@@ -28,8 +28,8 @@ The application integrates cloud storage, REST APIs, and a dynamic React fronten
               │
       ┌───────┴────────┐
       ▼                ▼
- ImageKit          MongoDB
- (Image Storage)   (Post Data)
+ ImageKit             MongoDB
+    
 
 
 🔍 Flow Explanation
